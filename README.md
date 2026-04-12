@@ -1,26 +1,31 @@
-# 🖥️ Personal Dashboard
+# Node.js Authentication API with MSSQL
 
-A full-stack personal dashboard web application with Node.js backend and React frontend. Centralize your daily tools, analytics, and productivity metrics in one customizable interface.
+A secure REST API for user authentication with JWT tokens and MSSQL database. Features user registration, login, and protected routes.
 
-![Dashboard Preview] <!-- Replace with actual screenshot -->
+## 🚀 Features
 
-## ✨ Features
+- ✅ User registration with password hashing (bcrypt)
+- ✅ User login with JWT token generation
+- ✅ Protected routes with JWT verification
+- ✅ MSSQL database integration
+- ✅ Input validation and error handling
+- ✅ Environment configuration
+- ✅ CORS enabled
+- ✅ Automatic database table creation
 
-### Core Features
-- 📊 **Drag-and-Drop Widget System** – Customize your layout
-- 🌤️ **Weather Widget** – Real-time weather with location detection
-- ✅ **Task Management** – Create, edit, and track tasks
-- 📅 **Calendar Integration** – Sync with Google Calendar
-- 📈 **Analytics Dashboard** – Personal metrics and habit tracking
-- 🔗 **Quick Links** – Bookmark manager with categories
-- 🌓 **Dark/Light Mode** – Theme switching with persistence
-- 🔐 **User Authentication** – Secure login with JWT
+## 📋 Prerequisites
 
-### Backend Features
-- 🗄️ **RESTful API** – Well-documented endpoints
-- 🔒 **Authentication** – JWT-based auth with refresh tokens
-- 💾 **Database** – MongoDB/PostgreSQL for data persistence
-- 📧 **Email Notifications** – Daily summaries and reminders
-- 🔄 **Cron Jobs** – Automated data fetching and cleanup
-- 🛡️ **Rate Limiting** – API protection against abuse
-- 📊 **Logging** – Winston logger for debugging
+Before you begin, ensure you have the following installed:
+
+- [Node.js](https://nodejs.org/) (v14 or higher)
+- [npm](https://www.npmjs.com/) (v6 or higher)
+- [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (2017 or higher)
+- [SQL Server Management Studio (SSMS)](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) (optional, for database management)
+
+## 🛠️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Rithurajsun04/DevPro1.git
+cd DevPro1
